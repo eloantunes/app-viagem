@@ -9,7 +9,7 @@
 
 ## 📖 Sobre o projeto
 
-O **[Nome do Projeto]** é um aplicativo web de planejamento de viagens. O usuário navega por **cards de destinos**, seleciona os que despertam seu interesse e, com base nas suas preferências, a IA gera um **roteiro completo e organizado por dia**, contendo informações práticas para a viagem.
+O **"app-viagem"** é um aplicativo web de planejamento de viagens. O usuário navega por **cards de destinos**, seleciona os que despertam seu interesse e, com base nas suas preferências, a IA gera um **roteiro completo e organizado por dia**, contendo informações práticas para a viagem.
 
 ### O problema
 
