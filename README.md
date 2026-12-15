@@ -132,32 +132,6 @@ cd backend
 
 ---
 
-## 📁 Estrutura de pastas (proposta)
-
-```
-.
-├── frontend/          # Aplicação Angular
-│   └── src/app/
-│       ├── core/
-│       ├── features/
-│       │   ├── destinations/   # Cards de destinos
-│       │   ├── itinerary/      # Roteiro gerado
-│       │   └── map/            # Mapa interativo
-│       └── shared/
-├── backend/           # API Spring Boot
-│   └── src/main/java/
-│       ├── destinations/
-│       ├── itinerary/
-│       ├── ai/
-│       ├── maps/
-│       └── export/
-├── docs/              # Documentação e decisões de arquitetura
-├── docker-compose.yml
-└── README.md
-```
-
----
-
 ## 🗺️ Roadmap
 
 | Fase | Objetivo | Status |
