@@ -1,4 +1,4 @@
-# ✈️ [Nome do Projeto]
+# ✈️ App-viagem [nome temporário]
 
 > Monte roteiros de viagem personalizados com inteligência artificial: escolha destinos em cards, e receba um itinerário completo com horários, preços médios, permissões necessárias e mapa detalhado.
 
